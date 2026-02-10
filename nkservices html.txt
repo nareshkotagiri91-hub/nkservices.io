@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NK Services - USA Visa Slots, CA CE Reports & More</title>
+  <meta name="description" content="NK Services offers USA visa slots, CA CE reports, overseas education guidance, GST registration & filings, and ITR filings." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">NK Services</a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Hero">
+    <div class="container">
+      <h1>Your trusted partner for visa slots, CE reports, overseas education, GST filings, and ITR filings</h1>
+      <p>We provide expert assistance for USA visa slots, CA CE reports, overseas education guidance, GST registration & filings, and ITR filings.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="services" class="container services" aria-label="Services we provide">
+    <h2>Our Services</h2>
+    <ul class="service-list">
+      <li>
+        <h3>USA Visa Slots</h3>
+        <p>Assistance with booking and preparing for USA visa interview slots.</p>
+      </li>
+      <li>
+        <h3>CA CE Reports</h3>
+        <p>Guidance and support for CA CE reports preparation and submission.</p>
+      </li>
+      <li>
+        <h3>Overseas Education</h3>
+        <p>Consultation for studying abroad, admissions, and visa processes.</p>
+      </li>
+      <li>
+        <h3>GST Registration & Filings</h3>
+        <p>Registration, compliance, and filing services for GST.</p>
+      </li>
+      <li>
+        <h3>ITR Filings</h3>
+        <p>Tax return filing services for individuals and businesses.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="about" class="container about" aria-label="About NK Services">
+    <h2>About NK Services</h2>
+    <p>NK Services provides specialized support across immigration, education, and tax compliance. Our team helps clients navigate complex regulatory requirements with clarity and efficiency.</p>
+  </section>
+
+  <section id="contact" class="container contact" aria-label="Contact NK Services">
+    <h2>Contact Us</h2>
+    <address>
+      <strong>Address:</strong> KPHB Colony, Hyderabad, Telangana - 500085
+    </address>
+    <p><strong>Phone:</strong> +91 90145 01809</p>
+    <p><strong>Email:</strong> <a href="mailto:services90145@nkservices.io">services90145@nkservices.io</a></p>
+  </section>
+
+  <footer class="site-footer" aria-label="Footer">
+    <div class="container">
+      <p>&copy; 2026 NK Services. All rights reserved.</p>
+      <p>Website: <a href="https://www.nkservices.io" target="_blank" rel="noopener">www.nkservices.io</a></p>
+    </div>
+  </footer>
+</body>
+</html>
